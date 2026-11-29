@@ -1,0 +1,20 @@
+apiVersion: v1
+entries:
+  demo-web:
+  - apiVersion: v2
+    name: demo-web
+    version: 0.1.0
+    type: application
+    description: Controlled platform integration test
+    urls:
+    - demo-web-0.1.0.tgz
+    digest: 693491af1d0da3fd69ac062ea4daad0befcb3f06d3aa62c99b8decd07ac1c435
+  demo-invalid:
+  - apiVersion: v2
+    name: demo-invalid
+    version: 0.1.0
+    type: application
+    description: Controlled platform integration test
+    urls:
+    - demo-invalid-0.1.0.tgz
+    digest: d558036f736a193e3e307ee71264d597d7f8bda5c6e1c3f2e0391de493028765
